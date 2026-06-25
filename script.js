@@ -186,6 +186,6 @@ runButton.addEventListener("click", runCode);
 
 loadTheme();
 codeEditor.value = localStorage.getItem("java-compiler-code") || defaultCode;
-inputBox.value = localStorage.getItem("java-compiler-input") || "Codex";
+inputBox.value = localStorage.getItem("java-compiler-input") || "";
 updateLineNumbers();
 loadJavaRuntime();
