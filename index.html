@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Java Compiler</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Online IDE</p>
+        <h1>Java Compiler</h1>
+      </div>
+
+      <div class="actions">
+        <button class="icon-button" id="themeToggle" type="button" aria-label="Switch theme" title="Switch theme">
+          <span class="theme-icon" aria-hidden="true"></span>
+        </button>
+        <button class="secondary-button" id="clearButton" type="button">Clear</button>
+        <button class="primary-button" id="runButton" type="button">
+          <span class="play-icon" aria-hidden="true"></span>
+          Run
+        </button>
+      </div>
+    </header>
+
+    <section class="workspace" aria-label="Java compiler workspace">
+      <section class="editor-pane" aria-label="Code editor">
+        <div class="pane-header">
+          <span>Main.java</span>
+          <span id="runtimeLabel">Java</span>
+        </div>
+        <div class="editor-wrap">
+          <pre class="line-numbers" id="lineNumbers" aria-hidden="true">1</pre>
+          <textarea id="codeEditor" spellcheck="false" aria-label="Java source code"></textarea>
+        </div>
+      </section>
+
+      <section class="console-pane" aria-label="Program console">
+        <div class="pane-header">
+          <span>Console</span>
+          <span id="statusLabel">Ready</span>
+        </div>
+
+        <div class="console-grid">
+          <label class="terminal-box">
+            <span>Input</span>
+            <textarea id="inputBox" spellcheck="false" placeholder="Standard input"></textarea>
+          </label>
+
+          <label class="terminal-box">
+            <span>Output</span>
+            <textarea id="outputBox" spellcheck="false" readonly placeholder="Program output"></textarea>
+          </label>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
